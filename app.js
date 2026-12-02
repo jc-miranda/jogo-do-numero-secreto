@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 let listaDeNumerosSorteados = [];
 let numeroLimite = 10;
 let numerosecreto = gerarNumeroAleatorio();
@@ -64,3 +65,14 @@ function reiniciarJogo() {
     exibirMensagemInicial();
     document.getElementById('reiniciar').setAttribute('disabled', true);
 }
+=======
+function verificaIdade(idade) {
+    if (idade >=18) {
+        return "Maior de idade.";
+    } else {
+        return "Menor de idade."
+    }
+}
+
+console.log(verificaIdade(25));
+>>>>>>> 2329c9c (projeto inicial)
